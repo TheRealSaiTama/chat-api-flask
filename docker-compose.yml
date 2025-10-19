@@ -1,0 +1,10 @@
+version: '3.9'
+
+services:
+  chat_api:
+    build: .
+    ports:
+      - "5003:5000"
+    environment:
+      - FLASK_ENV=production
+    restart: unless-stopped
